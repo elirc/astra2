@@ -1,0 +1,78 @@
+{
+  "provenance": "Earned through public game actions from newGame(\"release-progression\"); no state grants.",
+  "progression": {
+    "simulationSeconds": 3190,
+    "cpuMs": 5250,
+    "gold": 13165,
+    "knowledge": 3,
+    "buildings": 33,
+    "population": 96,
+    "deliveries": 43,
+    "milestones": {
+      "forestry": 0,
+      "masonry": 10,
+      "education": 1050,
+      "commerce": 1220,
+      "textiles": 1420,
+      "shipbuilding": 1650,
+      "navigation": 1980,
+      "island-1": 1980,
+      "island-2": 1980,
+      "mining": 2160,
+      "metalworking": 2370,
+      "botany": 2550,
+      "agriculture": 2790,
+      "architecture": 3180,
+      "monument": 3180
+    },
+    "objectives": [
+      {
+        "id": "settlements",
+        "title": "An island union",
+        "description": "Establish three island settlements.",
+        "current": 3,
+        "target": 3,
+        "complete": true
+      },
+      {
+        "id": "population",
+        "title": "A thriving people",
+        "description": "Provide homes for 72 settlers across your islands.",
+        "current": 96,
+        "target": 72,
+        "complete": true
+      },
+      {
+        "id": "research",
+        "title": "An age of discovery",
+        "description": "Complete all twelve technologies.",
+        "current": 12,
+        "target": 12,
+        "complete": true
+      },
+      {
+        "id": "trade",
+        "title": "Connected shores",
+        "description": "Complete 20 automated cargo deliveries.",
+        "current": 43,
+        "target": 20,
+        "complete": true
+      },
+      {
+        "id": "monument",
+        "title": "A lasting legacy",
+        "description": "Build a Union Monument.",
+        "current": 1,
+        "target": 1,
+        "complete": true
+      }
+    ]
+  },
+  "benchmark": {
+    "playerBuildings": 101,
+    "ships": 6,
+    "simulationSeconds": 300,
+    "cpuMs": 1013,
+    "millisecondsPerSimulationSecond": 3.375
+  }
+}

@@ -1,0 +1,698 @@
+{
+  "project": "Tidebound",
+  "version": 1,
+  "updatedAt": "2026-09-05T14:51:20.536Z",
+  "phases": [
+    {
+      "id": 1,
+      "title": "Foundations"
+    },
+    {
+      "id": 2,
+      "title": "Playable vertical slice"
+    },
+    {
+      "id": 3,
+      "title": "Settlement economy"
+    },
+    {
+      "id": 4,
+      "title": "Archipelago"
+    },
+    {
+      "id": 5,
+      "title": "Ships and trade"
+    },
+    {
+      "id": 6,
+      "title": "Progression and events"
+    },
+    {
+      "id": 7,
+      "title": "Player experience"
+    },
+    {
+      "id": 8,
+      "title": "Persistence and resilience"
+    },
+    {
+      "id": 9,
+      "title": "Balance and performance"
+    },
+    {
+      "id": 10,
+      "title": "Release"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "P1-01",
+      "phase": 1,
+      "title": "Typed application shell",
+      "acceptance": "Vite and strict TypeScript build successfully.",
+      "owner": "integration",
+      "status": "done",
+      "dependencies": [],
+      "verification": "npm run build",
+      "completedAt": "2026-09-05T14:04:47.536Z"
+    },
+    {
+      "id": "P1-02",
+      "phase": 1,
+      "title": "Shared game contracts",
+      "acceptance": "Simulation, UI and renderer use src/types.ts.",
+      "owner": "integration",
+      "status": "done",
+      "dependencies": [],
+      "verification": "npm run check",
+      "completedAt": "2026-09-05T14:04:47.536Z"
+    },
+    {
+      "id": "P1-03",
+      "phase": 1,
+      "title": "Procedural asset system",
+      "acceptance": "All buildings, scenery and audio are generated locally.",
+      "owner": "integration",
+      "status": "done",
+      "dependencies": [],
+      "verification": "src/world.ts; src/audio.ts",
+      "completedAt": "2026-09-05T14:04:47.536Z"
+    },
+    {
+      "id": "P1-04",
+      "phase": 1,
+      "title": "Local typography",
+      "acceptance": "Fonts and licenses are bundled for offline operation.",
+      "owner": "integration",
+      "status": "done",
+      "dependencies": [],
+      "verification": "public/fonts/",
+      "completedAt": "2026-09-05T14:04:47.536Z"
+    },
+    {
+      "id": "P2-01",
+      "phase": 2,
+      "title": "Initial harbor settlement",
+      "acceptance": "Fresh game contains homes, production, storage and a ship.",
+      "owner": "integration",
+      "status": "done",
+      "dependencies": [
+        "phase-1"
+      ],
+      "verification": "tests/engine.test.ts",
+      "completedAt": "2026-09-05T14:04:47.536Z"
+    },
+    {
+      "id": "P2-02",
+      "phase": 2,
+      "title": "3D selection and placement",
+      "acceptance": "Clicking land constructs a building and updates residents.",
+      "owner": "integration",
+      "status": "done",
+      "dependencies": [
+        "phase-1"
+      ],
+      "verification": "artifacts/construction.png",
+      "completedAt": "2026-09-05T14:04:47.536Z"
+    },
+    {
+      "id": "P2-03",
+      "phase": 2,
+      "title": "Camera navigation",
+      "acceptance": "Orbit, zoom and island focus are available.",
+      "owner": "integration",
+      "status": "done",
+      "dependencies": [
+        "phase-1"
+      ],
+      "verification": "src/world.ts",
+      "completedAt": "2026-09-05T14:04:47.536Z"
+    },
+    {
+      "id": "P2-04",
+      "phase": 2,
+      "title": "Building inspection",
+      "acceptance": "Inspect and pause/resume production through the UI.",
+      "owner": "integration",
+      "status": "done",
+      "dependencies": [
+        "phase-1"
+      ],
+      "verification": "scripts/browser-check.mjs",
+      "completedAt": "2026-09-05T14:04:47.536Z"
+    },
+    {
+      "id": "P3-01",
+      "phase": 3,
+      "title": "Ten physical resources",
+      "acceptance": "All resource inventories participate in the simulation.",
+      "owner": "integration",
+      "status": "done",
+      "dependencies": [
+        "phase-2"
+      ],
+      "verification": "tests/engine.test.ts",
+      "completedAt": "2026-09-05T14:04:47.536Z"
+    },
+    {
+      "id": "P3-02",
+      "phase": 3,
+      "title": "Eighteen buildings",
+      "acceptance": "All catalog buildings have implemented behavior.",
+      "owner": "integration",
+      "status": "done",
+      "dependencies": [
+        "phase-2"
+      ],
+      "verification": "src/data.ts; tests/progression.test.ts",
+      "completedAt": "2026-09-05T14:04:47.536Z"
+    },
+    {
+      "id": "P3-03",
+      "phase": 3,
+      "title": "Workforce constraints",
+      "acceptance": "Insufficient workers reduce production with useful status.",
+      "owner": "integration",
+      "status": "done",
+      "dependencies": [
+        "phase-2"
+      ],
+      "verification": "tests/engine.test.ts",
+      "completedAt": "2026-09-05T14:04:47.536Z"
+    },
+    {
+      "id": "P3-04",
+      "phase": 3,
+      "title": "Storage accounting",
+      "acceptance": "Production and unloading honor storage limits.",
+      "owner": "integration",
+      "status": "done",
+      "dependencies": [
+        "phase-2"
+      ],
+      "verification": "tests/engine.test.ts",
+      "completedAt": "2026-09-05T14:04:47.536Z"
+    },
+    {
+      "id": "P3-05",
+      "phase": 3,
+      "title": "Population needs",
+      "acceptance": "Food, cloth and tea affect needs and happiness.",
+      "owner": "integration",
+      "status": "done",
+      "dependencies": [
+        "phase-2"
+      ],
+      "verification": "tests/engine.test.ts",
+      "completedAt": "2026-09-05T14:04:47.536Z"
+    },
+    {
+      "id": "P3-06",
+      "phase": 3,
+      "title": "Economic summaries",
+      "acceptance": "Inventory, population and production status are visible.",
+      "owner": "integration",
+      "status": "done",
+      "dependencies": [
+        "phase-2"
+      ],
+      "verification": "src/main.ts",
+      "completedAt": "2026-09-05T14:04:47.536Z"
+    },
+    {
+      "id": "P4-01",
+      "phase": 4,
+      "title": "Seeded worlds",
+      "acceptance": "The same seed reproduces the same world.",
+      "owner": "world-view / simulation",
+      "status": "done",
+      "dependencies": [
+        "phase-3"
+      ],
+      "verification": "tests/engine.test.ts",
+      "completedAt": "2026-09-05T14:04:47.536Z"
+    },
+    {
+      "id": "P4-02",
+      "phase": 4,
+      "title": "Three biomes",
+      "acceptance": "Temperate, tropical and volcanic islands have different bonuses.",
+      "owner": "world-view / simulation",
+      "status": "done",
+      "dependencies": [
+        "phase-3"
+      ],
+      "verification": "src/data.ts; src/engine.ts",
+      "completedAt": "2026-09-05T14:04:47.536Z"
+    },
+    {
+      "id": "P4-03",
+      "phase": 4,
+      "title": "Exploration",
+      "acceptance": "Expeditions reveal islands and spend coins.",
+      "owner": "world-view / simulation",
+      "status": "done",
+      "dependencies": [
+        "phase-3"
+      ],
+      "verification": "tests/engine.test.ts",
+      "completedAt": "2026-09-05T14:04:47.536Z"
+    },
+    {
+      "id": "P4-04",
+      "phase": 4,
+      "title": "Settlement expansion",
+      "acceptance": "Navigation and provisions gate new settlements.",
+      "owner": "world-view / simulation",
+      "status": "done",
+      "dependencies": [
+        "phase-3"
+      ],
+      "verification": "tests/progression.test.ts",
+      "completedAt": "2026-09-05T14:04:47.536Z"
+    },
+    {
+      "id": "P4-05",
+      "phase": 4,
+      "title": "Interactive atlas",
+      "acceptance": "Map and island list allow island focus.",
+      "owner": "world-view / simulation",
+      "status": "done",
+      "dependencies": [
+        "phase-3"
+      ],
+      "verification": "src/main.ts",
+      "completedAt": "2026-09-05T14:04:47.536Z"
+    },
+    {
+      "id": "P5-01",
+      "phase": 5,
+      "title": "Ship construction",
+      "acceptance": "Shipyards spend real materials to launch vessels.",
+      "owner": "simulation",
+      "status": "done",
+      "dependencies": [
+        "phase-4"
+      ],
+      "verification": "tests/progression.test.ts",
+      "completedAt": "2026-09-05T14:04:47.536Z"
+    },
+    {
+      "id": "P5-02",
+      "phase": 5,
+      "title": "Navigable sea routes",
+      "acceptance": "Routes avoid conservative island shorelines.",
+      "owner": "simulation",
+      "status": "done",
+      "dependencies": [
+        "phase-4"
+      ],
+      "verification": "tests/engine.test.ts",
+      "completedAt": "2026-09-05T14:04:47.536Z"
+    },
+    {
+      "id": "P5-03",
+      "phase": 5,
+      "title": "Two-way cargo transfer",
+      "acceptance": "Goods travel in finite ship holds.",
+      "owner": "simulation",
+      "status": "done",
+      "dependencies": [
+        "phase-4"
+      ],
+      "verification": "tests/engine.test.ts",
+      "completedAt": "2026-09-05T14:04:47.536Z"
+    },
+    {
+      "id": "P5-04",
+      "phase": 5,
+      "title": "Partial unloading",
+      "acceptance": "Full destinations retain undelivered cargo without duplication.",
+      "owner": "simulation",
+      "status": "done",
+      "dependencies": [
+        "phase-4"
+      ],
+      "verification": "tests/engine.test.ts",
+      "completedAt": "2026-09-05T14:04:47.536Z"
+    },
+    {
+      "id": "P5-05",
+      "phase": 5,
+      "title": "Three NPC ports",
+      "acceptance": "Independent ports stock and exchange physical resources.",
+      "owner": "simulation",
+      "status": "done",
+      "dependencies": [
+        "phase-4"
+      ],
+      "verification": "src/engine.ts",
+      "completedAt": "2026-09-05T14:04:47.536Z"
+    },
+    {
+      "id": "P5-06",
+      "phase": 5,
+      "title": "Route and market UI",
+      "acceptance": "Create routes, pause/resume and buy/sell goods.",
+      "owner": "simulation",
+      "status": "done",
+      "dependencies": [
+        "phase-4"
+      ],
+      "verification": "scripts/browser-check.mjs",
+      "completedAt": "2026-09-05T14:49:11.285Z"
+    },
+    {
+      "id": "P6-01",
+      "phase": 6,
+      "title": "Twelve technologies",
+      "acceptance": "Prerequisites and knowledge costs gate research.",
+      "owner": "simulation",
+      "status": "done",
+      "dependencies": [
+        "phase-5"
+      ],
+      "verification": "tests/engine.test.ts",
+      "completedAt": "2026-09-05T14:04:47.536Z"
+    },
+    {
+      "id": "P6-02",
+      "phase": 6,
+      "title": "Four events",
+      "acceptance": "Storm, drought, festival and windfall alter the economy.",
+      "owner": "simulation",
+      "status": "done",
+      "dependencies": [
+        "phase-5"
+      ],
+      "verification": "src/engine.ts",
+      "completedAt": "2026-09-05T14:04:47.536Z"
+    },
+    {
+      "id": "P6-03",
+      "phase": 6,
+      "title": "Victory and sandbox",
+      "acceptance": "All five objectives trigger victory and continued play.",
+      "owner": "simulation",
+      "status": "done",
+      "dependencies": [
+        "phase-5"
+      ],
+      "verification": "tests/progression.test.ts",
+      "completedAt": "2026-09-05T14:04:47.536Z"
+    },
+    {
+      "id": "P6-04",
+      "phase": 6,
+      "title": "Earned progression",
+      "acceptance": "Public actions reach victory without injected resources.",
+      "owner": "simulation",
+      "status": "done",
+      "dependencies": [
+        "phase-5"
+      ],
+      "verification": "tests/progression.test.ts; artifacts/simulation-report.json",
+      "completedAt": "2026-09-05T14:04:47.536Z"
+    },
+    {
+      "id": "P7-01",
+      "phase": 7,
+      "title": "Guided first settlement",
+      "acceptance": "Live checklist and help explain growth and production.",
+      "owner": "integration",
+      "status": "done",
+      "dependencies": [
+        "phase-6"
+      ],
+      "verification": "artifacts/how-to-play.png",
+      "completedAt": "2026-09-05T14:49:11.285Z"
+    },
+    {
+      "id": "P7-02",
+      "phase": 7,
+      "title": "Coherent 3D presentation",
+      "acceptance": "Islands, roofs, coastal water and ships render correctly.",
+      "owner": "integration",
+      "status": "done",
+      "dependencies": [
+        "phase-6"
+      ],
+      "verification": "artifacts/desktop-game.png",
+      "completedAt": "2026-09-05T14:49:11.285Z"
+    },
+    {
+      "id": "P7-03",
+      "phase": 7,
+      "title": "Day and night",
+      "acceptance": "The 120-second day matches the interface.",
+      "owner": "integration",
+      "status": "done",
+      "dependencies": [
+        "phase-6"
+      ],
+      "verification": "src/world.ts",
+      "completedAt": "2026-09-05T14:04:47.536Z"
+    },
+    {
+      "id": "P7-04",
+      "phase": 7,
+      "title": "Procedural sound",
+      "acceptance": "Ambient ocean, musical tones and effects have volume controls.",
+      "owner": "integration",
+      "status": "done",
+      "dependencies": [
+        "phase-6"
+      ],
+      "verification": "src/audio.ts",
+      "completedAt": "2026-09-05T14:04:47.536Z"
+    },
+    {
+      "id": "P7-05",
+      "phase": 7,
+      "title": "Responsive controls",
+      "acceptance": "Desktop and narrow layouts remain usable.",
+      "owner": "integration",
+      "status": "done",
+      "dependencies": [
+        "phase-6"
+      ],
+      "verification": "artifacts/mobile-game.png",
+      "completedAt": "2026-09-05T14:49:11.285Z"
+    },
+    {
+      "id": "P7-06",
+      "phase": 7,
+      "title": "Keyboard and focus",
+      "acceptance": "Modal background is inert, focus is trapped and Escape closes.",
+      "owner": "integration",
+      "status": "done",
+      "dependencies": [
+        "phase-6"
+      ],
+      "verification": "src/main.ts",
+      "completedAt": "2026-09-05T14:04:47.536Z"
+    },
+    {
+      "id": "P8-01",
+      "phase": 8,
+      "title": "Validated saves",
+      "acceptance": "Malformed and incompatible save files are rejected.",
+      "owner": "integration",
+      "status": "done",
+      "dependencies": [
+        "phase-7"
+      ],
+      "verification": "tests/engine.test.ts",
+      "completedAt": "2026-09-05T14:04:47.536Z"
+    },
+    {
+      "id": "P8-02",
+      "phase": 8,
+      "title": "Exact continuation",
+      "acceptance": "Save/load preserves deterministic continuation.",
+      "owner": "integration",
+      "status": "done",
+      "dependencies": [
+        "phase-7"
+      ],
+      "verification": "tests/engine.test.ts",
+      "completedAt": "2026-09-05T14:04:47.536Z"
+    },
+    {
+      "id": "P8-03",
+      "phase": 8,
+      "title": "Manual and autosave",
+      "acceptance": "Slots and settings survive reload.",
+      "owner": "integration",
+      "status": "done",
+      "dependencies": [
+        "phase-7"
+      ],
+      "verification": "scripts/browser-check.mjs",
+      "completedAt": "2026-09-05T14:49:11.285Z"
+    },
+    {
+      "id": "P8-04",
+      "phase": 8,
+      "title": "Export and import",
+      "acceptance": "Save files round-trip through browser controls.",
+      "owner": "integration",
+      "status": "done",
+      "dependencies": [
+        "phase-7"
+      ],
+      "verification": "scripts/browser-check.mjs",
+      "completedAt": "2026-09-05T14:49:11.285Z"
+    },
+    {
+      "id": "P8-05",
+      "phase": 8,
+      "title": "Recoverable import failure",
+      "acceptance": "Invalid import leaves active game intact.",
+      "owner": "integration",
+      "status": "done",
+      "dependencies": [
+        "phase-7"
+      ],
+      "verification": "scripts/browser-check.mjs",
+      "completedAt": "2026-09-05T14:49:11.285Z"
+    },
+    {
+      "id": "P9-01",
+      "phase": 9,
+      "title": "Scenario pacing evidence",
+      "acceptance": "Earned automated victory time is measured and disclosed.",
+      "owner": "integration",
+      "status": "done",
+      "dependencies": [
+        "phase-8"
+      ],
+      "verification": "artifacts/simulation-report.json",
+      "completedAt": "2026-09-05T14:04:47.536Z"
+    },
+    {
+      "id": "P9-02",
+      "phase": 9,
+      "title": "Large simulation benchmark",
+      "acceptance": "Measure 101 buildings and six ships with earned state.",
+      "owner": "integration",
+      "status": "done",
+      "dependencies": [
+        "phase-8"
+      ],
+      "verification": "artifacts/simulation-report.json",
+      "completedAt": "2026-09-05T14:04:47.536Z"
+    },
+    {
+      "id": "P9-03",
+      "phase": 9,
+      "title": "Rendered performance",
+      "acceptance": "Measure actual Chrome rendering with a late-game save.",
+      "owner": "integration",
+      "status": "done",
+      "dependencies": [
+        "phase-8"
+      ],
+      "verification": "artifacts/performance-report.json",
+      "completedAt": "2026-09-05T14:49:11.285Z"
+    },
+    {
+      "id": "P9-04",
+      "phase": 9,
+      "title": "Browser runtime errors",
+      "acceptance": "Core browser workflow completes with no page errors.",
+      "owner": "integration",
+      "status": "done",
+      "dependencies": [
+        "phase-8"
+      ],
+      "verification": "artifacts/browser-report.json",
+      "completedAt": "2026-09-05T14:49:11.285Z"
+    },
+    {
+      "id": "P10-01",
+      "phase": 10,
+      "title": "Reproducible production build",
+      "acceptance": "Clean dependency install, tests and build pass.",
+      "owner": "integration",
+      "status": "done",
+      "dependencies": [
+        "phase-9"
+      ],
+      "verification": "npm ci; npm test; npm run build",
+      "completedAt": "2026-09-05T14:51:20.536Z"
+    },
+    {
+      "id": "P10-02",
+      "phase": 10,
+      "title": "Standalone progress dashboard",
+      "acceptance": "Checklist and completion history are visible.",
+      "owner": "integration",
+      "status": "done",
+      "dependencies": [
+        "phase-9"
+      ],
+      "verification": "progress.html",
+      "completedAt": "2026-09-05T14:51:20.536Z"
+    },
+    {
+      "id": "P10-03",
+      "phase": 10,
+      "title": "Player documentation",
+      "acceptance": "README explains setup, controls, systems and saves.",
+      "owner": "integration",
+      "status": "done",
+      "dependencies": [
+        "phase-9"
+      ],
+      "verification": "README.md",
+      "completedAt": "2026-09-05T14:49:11.285Z"
+    },
+    {
+      "id": "P10-04",
+      "phase": 10,
+      "title": "Architecture and credits",
+      "acceptance": "Document modules, generated assets and bundled font licenses.",
+      "owner": "integration",
+      "status": "done",
+      "dependencies": [
+        "phase-9"
+      ],
+      "verification": "ARCHITECTURE.md; ASSET_CREDITS.md",
+      "completedAt": "2026-09-05T14:49:11.285Z"
+    },
+    {
+      "id": "P10-05",
+      "phase": 10,
+      "title": "Release evidence and limitations",
+      "acceptance": "Report actual verification and remaining limits.",
+      "owner": "integration",
+      "status": "done",
+      "dependencies": [
+        "phase-9"
+      ],
+      "verification": "VERIFICATION.md",
+      "completedAt": "2026-09-05T14:51:20.536Z"
+    }
+  ],
+  "history": [
+    {
+      "at": "2026-09-05T14:04:47.536Z",
+      "done": 35,
+      "total": 49,
+      "note": "Initial integration audit: simulation accepted; browser verification in progress."
+    },
+    {
+      "at": "2026-09-05T14:49:11.285Z",
+      "done": 46,
+      "total": 49,
+      "note": "Browser workflows and optimized scene accepted; final production gates remain."
+    },
+    {
+      "at": "2026-09-05T14:51:20.536Z",
+      "done": 49,
+      "total": 49,
+      "note": "Release gates accepted after clean install, complete tests, production build and browser verification."
+    }
+  ]
+}

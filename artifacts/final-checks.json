@@ -1,0 +1,10 @@
+{
+  "date": "2026-09-05",
+  "node": "22.16.0",
+  "npmCi": { "passed": true, "packagesAudited": 67, "reportedVulnerabilities": 0 },
+  "tests": { "command": "npm test", "passed": 23, "failed": 0, "files": 2, "durationSeconds": 11.81 },
+  "productionBuild": { "command": "npm run build", "passed": true, "typecheckPassed": true, "entries": ["index.html", "progress.html"], "gameJavaScriptKb": 639.31, "gameJavaScriptGzipKb": 172.25 },
+  "earnedProgression": { "simulationSeconds": 3190, "victory": true, "cpuMilliseconds": 3244 },
+  "lateGameSimulation": { "playerBuildings": 101, "ships": 6, "simulationSeconds": 300, "cpuMilliseconds": 704 },
+  "notes": "Results transcribed from the successful clean-install command outputs. Graphics and browser evidence have separate JSON reports. Vite emits its standard advisory for the Three.js-containing chunk exceeding 500 KB."
+}
